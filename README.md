@@ -1,6 +1,14 @@
-# 🌍 AI Travel Planner & Agentic Travel Concierge Platform
+# AI Travel Concierge
 
-> An intelligent, multi-agent AI travel concierge that curates personalized itineraries, optimizes budgets, predicts crowd levels, fetches live weather, and plots interactive maps in real-time.
+Choose a destination, set a budget, and explore the itinerary one day at a time. Each stop shows a time, location, and cost.
+
+**My contribution:** I contributed to the Python and Flask backend. To follow a saved-trip request, start with the [Flask routes](Backend/app/routes/trips.py) and then open the [trip service](Backend/app/services/trip_service.py).
+
+[Watch the itinerary walkthrough](docs/previews/itinerary-walkthrough.gif) · [View the mobile screen](docs/previews/mobile.png) · [View the Python backend](Backend/)
+
+![An expanded day of a sample Tokyo and Kyoto itinerary](docs/previews/desktop.png)
+
+The previews use the app’s bundled Tokyo and Kyoto sample trip.
 
 ---
 
